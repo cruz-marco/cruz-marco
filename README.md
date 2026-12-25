@@ -34,7 +34,3 @@ O desafio é o que me move. Sou um estudante assíduo, explorando desde algoritm
 - [LinkedIn](https://www.linkedin.com/in/cruz-marco-rj)
 - [LinkTree](https://linktr.ee/cruz.marco.rj)
 - ✉️ marco_cruz@hotmail.com.br
-
----
-### ⚡ Powered by:
-![Python](https://cruz-marco.github.io/resumee/icons/pitao.png) ![Java](https://cruz-marco.github.io/resumee/icons/java.png) ![PHP](https://cruz-marco.github.io/resumee/icons/php.png) ![SQL](https://cruz-marco.github.io/resumee/icons/base-de-dados.png) ![Machine Learning](https://cruz-marco.github.io/resumee/icons/machine-learning.png) ![HTML5](https://cruz-marco.github.io/resumee/icons/html5.png) ![CSS3](https://cruz-marco.github.io/resumee/icons/css-3.png)
